@@ -1,0 +1,10 @@
+# Sensitive keys, proxies & local state - NEVER commit
+*.pem
+config.json
+intent*.json
+wallets.json
+proxies.txt
+.floprouter_keys.json
+*.log
+.DS_Store
+node_modules/
